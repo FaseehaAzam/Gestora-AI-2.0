@@ -1,0 +1,33 @@
+
+# Python virtual environment
+airctrl_env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local environment settings
+.env
+.env.*
+
+# Generated drawings
+airctrl_drawing.png
+
+# Gestora AI virtual environments
+gestora_env/
+airctrl_env/
